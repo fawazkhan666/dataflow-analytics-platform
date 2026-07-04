@@ -1,0 +1,41 @@
+customer_id,customer_name,email,country,region,segment,signup_date,lifetime_value
+C-2001,Acme Robotics,ops@acmerobotics.com,United States,Americas,Enterprise,2025-03-28,10903.48
+C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Americas,Startup,2024-07-29,64664.16
+C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,EMEA,SMB,2025-05-15,8639.28
+C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,EMEA,Enterprise,2025-06-06,40370.7
+C-2005,Ember Studio,hello@emberstudio.co,Australia,APAC,Startup,2024-02-26,41082.19
+C-2006,Fjord Systems,it@fjordsystems.no,Norway,EMEA,SMB,2025-06-09,37680.5
+C-2007,Glacier Health,procurement@glacierhealth.com,United States,Americas,Enterprise,2025-07-31,5667.44
+C-2008,Harbor Fintech,,Singapore,APAC,Startup,2025-04-18,60712.71
+C-2009,Acme Robotics 2,ops@acmerobotics.com,United States,Americas,Enterprise,2024-11-11,65233.57
+C-2010,Borealis Labs 2,purchasing@borealislabs.io,Canada,Americas,Startup,2025-02-09,23273.92
+C-2011,Cinder Analytics 2,finance@cinder.ai,United Kingdom,EMEA,SMB,2024-01-04,67249.5
+C-2012,Deltawave GmbH 2,einkauf@deltawave.de,Germany,EMEA,Enterprise,2025-08-15,7036.14
+C-2013,Ember Studio 2,hello@emberstudio.co,Australia,APAC,Startup,2025-03-09,31335.33
+C-2014,Fjord Systems 2,it@fjordsystems.no,Norway,EMEA,SMB,2024-03-06,48934.13
+C-2015,Glacier Health 2,procurement@glacierhealth.com,United States,Americas,Enterprise,2024-03-02,84145.16
+C-2016,Harbor Fintech 2,admin@harborfin.tech,Singapore,APAC,Startup,2024-03-11,88759.28
+C-2017,Acme Robotics 3,ops@acmerobotics.com,United States,Americas,Enterprise,2025-04-28,3340.27
+C-2018,Borealis Labs 3,purchasing@borealislabs.io,Canada,Americas,Startup,2025-02-22,16608.33
+C-2019,Cinder Analytics 3,,United Kingdom,EMEA,SMB,2024-05-18,69041.58
+C-2020,Deltawave GmbH 3,einkauf@deltawave.de,Germany,EMEA,Enterprise,2025-10-23,86758.54
+C-2021,Ember Studio 3,hello@emberstudio.co,Australia,APAC,Startup,2025-01-18,89360.67
+C-2022,Fjord Systems 3,it@fjordsystems.no,Norway,EMEA,SMB,2025-01-26,40644.07
+C-2023,Glacier Health 3,procurement@glacierhealth.com,United States,Americas,Enterprise,2025-01-21,34120.28
+C-2024,Harbor Fintech 3,admin@harborfin.tech,Singapore,APAC,Startup,2025-11-30,86790.92
+C-2025,Acme Robotics 4,ops@acmerobotics.com,United States,Americas,Enterprise,2025-07-06,12402.59
+C-2026,Borealis Labs 4,purchasing@borealislabs.io,Canada,Americas,Startup,2024-12-22,11117.67
+C-2027,Cinder Analytics 4,finance@cinder.ai,United Kingdom,EMEA,SMB,2025-07-04,35678.75
+C-2028,Deltawave GmbH 4,einkauf@deltawave.de,Germany,EMEA,Enterprise,2024-05-10,65643.3
+C-2029,Ember Studio 4,hello@emberstudio.co,Australia,APAC,Startup,2024-08-16,75216.53
+C-2030,Fjord Systems 4,,Norway,EMEA,SMB,2024-01-24,88074.92
+C-2031,Glacier Health 4,procurement@glacierhealth.com,United States,Americas,Enterprise,2025-04-19,60778.24
+C-2032,Harbor Fintech 4,admin@harborfin.tech,Singapore,APAC,Startup,2025-07-11,38459.46
+C-2033,Acme Robotics 5,ops@acmerobotics.com,United States,Americas,Enterprise,2025-01-23,74190.76
+C-2034,Borealis Labs 5,purchasing@borealislabs.io,Canada,Americas,Startup,2024-09-10,41725.96
+C-2035,Cinder Analytics 5,finance@cinder.ai,United Kingdom,EMEA,SMB,2024-06-07,25170.65
+C-2036,Deltawave GmbH 5,einkauf@deltawave.de,Germany,EMEA,Enterprise,2024-04-25,3383.45
+C-2037,Ember Studio 5,hello@emberstudio.co,Australia,APAC,Startup,2025-11-07,38022.03
+C-2038,Fjord Systems 5,it@fjordsystems.no,Norway,EMEA,SMB,2024-01-17,22039.63
+C-2039,Glacier Health 5,procurement@glacierhealth.com,United States,Americas,Enterprise,2024-03-09,9530.26
+C-2040,Harbor Fintech 5,admin@harborfin.tech,Singapore,APAC,Startup,2024-02-04,40456.48

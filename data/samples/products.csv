@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,unit_cost,stock_qty,is_active
+P-1001,Aurora Standing Desk,Furniture,549.0,339.29,49,True
+P-1002,Nimbus Ergonomic Chair,Furniture,329.0,151.69,449,True
+P-1003,"Flux 27"" Monitor",Electronics,289.99,146.25,794,True
+P-1004,Torrent Mechanical Keyboard,Electronics,129.5,74.59,296,True
+P-1005,Drift Wireless Mouse,Electronics,59.99,40.74,589,True
+P-1006,Summit Laptop Stand,Accessories,79.0,47.36,688,True
+P-1007,Haven Desk Lamp,Accessories,45.25,23.04,146,True
+P-1008,Pulse USB-C Dock,Electronics,199.0,115.48,423,True
+P-1009,Cove Acoustic Panel,Office Supplies,89.0,41.41,605,True
+P-1010,Ridge Notebook Set,Office Supplies,24.99,16.94,641,True

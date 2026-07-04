@@ -1,0 +1,396 @@
+order_id,order_date,product_id,product_name,category,customer_id,customer_name,email,country,segment,quantity,unit_price
+SO-10369,2026-01-24,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,199.0
+SO-10086,2026-03-20,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,59.99
+SO-10214,2026-03-30,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,199.0
+SO-10068,2026-01-09,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,10,59.99
+SO-10102,2026-01-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,329.0
+SO-10015,2026-02-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,329.0
+SO-10345,2026-03-16,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,9,79.0
+SO-10104,2026-01-30,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,1,59.99
+SO-10228,2026-02-15,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,7,329.0
+SO-10133,2026-03-01,P-1004,Torrent Mechanical Keyboard,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,129.5
+SO-10152,2026-01-12,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,11,24.99
+SO-10134,2026-02-27,P-1008,Pulse USB-C Dock,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,10,199.0
+SO-10148,2026-03-05,P-1005,Drift Wireless Mouse,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,59.99
+SO-10349,2026-03-14,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,10,129.5
+SO-10373,2026-03-16,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,329.0
+SO-10110,2026-02-15,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,12,24.99
+SO-10301,2026-01-19,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,1,45.25
+SO-10163,2026-01-23,P-1005,Drift Wireless Mouse,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,10,59.99
+SO-10125,2026-01-13,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,4,24.99
+SO-10167,2026-01-15,P-1010,Ridge Notebook Set,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,12,24.99
+SO-10054,2026-01-14,P-1007,Haven Desk Lamp,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,2,45.25
+SO-10368,2026-01-17,P-1005,Drift Wireless Mouse,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,1,59.99
+SO-10227,2026-03-24,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,24.99
+SO-10320,2026-01-04,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,3,129.5
+SO-10262,2026-02-11,P-1006,Summit Laptop Stand,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,11,79.0
+SO-10014,2026-01-12,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,129.5
+SO-10121,2026-01-28,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,59.99
+SO-10295,2026-03-11,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,549.0
+SO-10272,2026-03-17,P-1004,Torrent Mechanical Keyboard,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,3,129.5
+SO-10010,2026-01-07,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,24.99
+SO-10245,2026-03-01,P-1008,Pulse USB-C Dock,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,9,199.0
+SO-10374,2026-03-24,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,7,24.99
+SO-10162,2026-03-02,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,12,329.0
+SO-10018,2026-03-11,P-1002,Nimbus Ergonomic Chair,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,12,329.0
+SO-10364,2026-03-10,P-1010,Ridge Notebook Set,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,11,24.99
+SO-10344,2026-03-19,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,5,549.0
+SO-10275,2026-03-29,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,9,199.0
+SO-10201,2026-02-22,P-1002,Nimbus Ergonomic Chair,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,8,329.0
+SO-10324,2026-03-07,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,329.0
+SO-10099,2026-01-05,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,289.99
+SO-10242,2026-01-16,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,329.0
+SO-10303,2026-03-11,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,3,329.0
+SO-10053,2026-02-02,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,8,289.99
+SO-10063,2026-03-05,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,289.99
+SO-10251,2026-02-15,P-1009,Cove Acoustic Panel,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,6,89.0
+SO-10149,2026-03-28,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,11,45.25
+SO-10379,2026-02-21,P-1009,Cove Acoustic Panel,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,5,89.0
+SO-10178,2026-01-25,P-1008,Pulse USB-C Dock,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,8,199.0
+SO-10071,2026-03-08,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,289.99
+SO-10143,2026-02-24,P-1006,Summit Laptop Stand,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,79.0
+SO-10362,2026-02-15,P-1004,Torrent Mechanical Keyboard,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,7,129.5
+SO-19998,2026-02-30,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,289.99
+SO-10027,2026-02-17,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,4,24.99
+SO-10257,2026-01-14,P-1009,Cove Acoustic Panel,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,8,89.0
+SO-10215,2026-02-25,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,2,59.99
+SO-10177,2026-02-14,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,199.0
+SO-10189,2026-01-17,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,12,59.99
+SO-10338,2026-03-30,P-1006,Summit Laptop Stand,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,8,79.0
+SO-10261,2026-03-26,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,2,24.99
+SO-10062,2026-01-13,P-1001,Aurora Standing Desk,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,549.0
+SO-10003,2026-01-13,P-1001,Aurora Standing Desk,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,549.0
+SO-10246,2026-01-26,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,10,289.99
+SO-10159,2026-01-05,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,329.0
+SO-10271,2026-03-22,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,11,329.0
+SO-10206,2026-02-09,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,10,199.0
+SO-10024,2026-03-25,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,199.0
+SO-10339,2026-01-12,P-1002,Nimbus Ergonomic Chair,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,2,329.0
+SO-10298,2026-03-03,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,1,329.0
+SO-10116,2026-03-07,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,5,329.0
+SO-10091,2026-02-27,P-1005,Drift Wireless Mouse,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,9,59.99
+SO-10050,2026-01-10,P-1001,Aurora Standing Desk,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,1,549.0
+SO-10160,2026-03-22,P-1004,Torrent Mechanical Keyboard,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,3,129.5
+SO-10266,2026-01-23,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,12,329.0
+SO-10040,2026-01-09,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,4,59.99
+SO-10376,2026-03-22,P-1006,Summit Laptop Stand,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,8,79.0
+SO-10150,2026-03-02,P-1007,Haven Desk Lamp,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,45.25
+SO-10103,2026-03-01,P-1004,Torrent Mechanical Keyboard,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,6,129.5
+SO-10361,2026-02-24,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,5,199.0
+SO-10261,2026-03-26,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,2,24.99
+SO-10280,2026-03-16,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,5,45.25
+SO-10058,2026-02-02,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,79.0
+SO-10139,2026-02-05,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,6,59.99
+SO-10221,2026-02-27,P-1009,Cove Acoustic Panel,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,2,89.0
+,2026-01-15,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,1,59.99
+SO-10276,2026-02-27,P-1003,"Flux 27"" Monitor",Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,6,289.99
+SO-10203,2026-01-12,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,24.99
+SO-10239,2026-01-05,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,11,199.0
+SO-10087,2026-03-30,P-1006,Summit Laptop Stand,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,11,79.0
+SO-10022,2026-01-10,P-1007,Haven Desk Lamp,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,45.25
+SO-10082,2026-03-12,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,12,289.99
+SO-10377,2026-02-26,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,2,79.0
+SO-10124,2026-02-07,P-1003,"Flux 27"" Monitor",Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,9,289.99
+SO-10232,2026-03-01,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,89.0
+SO-10310,2026-01-09,P-1006,Summit Laptop Stand,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,79.0
+SO-10142,2026-02-24,P-1004,Torrent Mechanical Keyboard,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,7,129.5
+SO-10042,2026-03-11,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,199.0
+SO-10332,2026-03-01,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,9,89.0
+SO-10375,2026-02-22,P-1005,Drift Wireless Mouse,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,1,59.99
+SO-10238,2026-02-07,P-1009,Cove Acoustic Panel,Office Supplies,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,8,89.0
+SO-10181,2026-01-12,P-1009,Cove Acoustic Panel,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,4,89.0
+SO-10311,2026-01-17,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,59.99
+SO-10080,2026-01-18,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,6,129.5
+SO-10255,2026-02-20,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,11,199.0
+SO-10250,2026-01-21,P-1010,Ridge Notebook Set,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,8,24.99
+SO-10030,2026-02-20,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,7,45.25
+SO-10044,2026-01-29,P-1005,Drift Wireless Mouse,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,9,59.99
+SO-10008,2026-01-15,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,2,129.5
+SO-10318,2026-01-24,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,89.0
+SO-10045,2026-02-22,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,11,129.5
+SO-10119,2026-03-21,P-1007,Haven Desk Lamp,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,10,45.25
+SO-10334,2026-02-26,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,329.0
+SO-10032,2026-03-30,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,12,89.0
+SO-10130,2026-01-20,P-1007,Haven Desk Lamp,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,11,45.25
+SO-10365,2026-01-30,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,7,59.99
+SO-10176,2026-02-28,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,329.0
+SO-10005,2026-01-30,P-1009,Cove Acoustic Panel,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,89.0
+SO-10265,2026-01-14,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,11,329.0
+SO-10193,2026-01-14,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,24.99
+SO-10371,2026-02-21,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,12,79.0
+SO-10002,2026-03-18,P-1009,Cove Acoustic Panel,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,7,89.0
+SO-10315,2026-03-18,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,4,329.0
+SO-10208,2026-01-28,P-1001,Aurora Standing Desk,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,11,549.0
+SO-10100,2026-03-28,P-1006,Summit Laptop Stand,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,12,79.0
+SO-10211,2026-01-02,P-1002,Nimbus Ergonomic Chair,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,7,329.0
+SO-10299,2026-03-21,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,4,24.99
+SO-10279,2026-01-15,P-1007,Haven Desk Lamp,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,45.25
+SO-10122,2026-03-02,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,8,24.99
+SO-10017,2026-03-30,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,11,129.5
+SO-10328,2026-02-27,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,2,329.0
+SO-10234,2026-03-27,P-1007,Haven Desk Lamp,Accessories,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,45.25
+SO-10281,2026-03-27,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,7,59.99
+SO-10187,2026-03-13,P-1006,Summit Laptop Stand,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,79.0
+SO-10138,2026-02-27,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,129.5
+SO-10113,2026-02-26,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,1,59.99
+SO-10000,2026-02-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,329.0
+SO-10273,2026-03-24,P-1004,Torrent Mechanical Keyboard,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,5,129.5
+SO-10099,2026-01-05,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,289.99
+SO-10036,2026-03-23,P-1003,"Flux 27"" Monitor",Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,5,289.99
+SO-10147,2026-03-05,P-1009,Cove Acoustic Panel,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,4,89.0
+SO-10222,2026-02-26,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,12,24.99
+SO-10367,2026-01-19,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,5,59.99
+SO-10137,2026-03-09,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,8,129.5
+SO-10127,2026-02-02,P-1001,Aurora Standing Desk,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,8,549.0
+SO-10153,2026-03-02,P-1007,Haven Desk Lamp,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,45.25
+SO-10016,2026-02-18,P-1006,Summit Laptop Stand,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,6,79.0
+SO-10117,2026-02-22,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,12,45.25
+SO-10218,2026-03-19,P-1003,"Flux 27"" Monitor",Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,289.99
+SO-10378,2026-03-18,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,7,129.5
+SO-10012,2026-03-23,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,10,89.0
+SO-10202,2026-01-21,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,3,329.0
+SO-10327,2026-02-22,P-1001,Aurora Standing Desk,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,7,549.0
+SO-10204,2026-03-20,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,10,329.0
+SO-10169,2026-03-27,P-1006,Summit Laptop Stand,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,79.0
+SO-10357,2026-02-10,P-1003,"Flux 27"" Monitor",Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,12,289.99
+SO-10108,2026-01-16,P-1006,Summit Laptop Stand,Accessories,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,79.0
+SO-10219,2026-02-27,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,24.99
+SO-10360,2026-03-27,P-1005,Drift Wireless Mouse,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,7,59.99
+SO-10359,2026-03-29,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,289.99
+SO-10170,2026-01-03,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,329.0
+SO-10055,2026-02-25,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,45.25
+SO-10337,2026-03-28,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,5,45.25
+SO-10004,2026-03-14,P-1004,Torrent Mechanical Keyboard,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,129.5
+SO-10356,2026-03-01,P-1007,Haven Desk Lamp,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,45.25
+SO-10001,2026-01-15,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,11,129.5
+SO-10157,2026-01-04,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,12,329.0
+SO-10363,2026-03-29,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,11,329.0
+SO-10284,2026-01-30,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,11,24.99
+SO-10342,2026-03-28,P-1009,Cove Acoustic Panel,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,2,89.0
+SO-10233,2026-02-12,P-1006,Summit Laptop Stand,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,79.0
+SO-10073,2026-01-17,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,10,129.5
+SO-10277,2026-03-24,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,24.99
+SO-10212,2026-02-08,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,199.0
+SO-10194,2026-02-17,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,3,59.99
+SO-10085,2026-03-13,P-1002,Nimbus Ergonomic Chair,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,329.0
+SO-10166,2026-01-27,P-1007,Haven Desk Lamp,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,2,45.25
+SO-10025,2026-01-19,P-1003,"Flux 27"" Monitor",Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,289.99
+SO-10313,2026-01-08,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,6,24.99
+SO-10007,2026-02-06,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,3,45.25
+SO-10057,2026-02-22,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,12,329.0
+SO-10183,2026-02-28,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,199.0
+SO-10370,2026-03-07,P-1007,Haven Desk Lamp,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,9,45.25
+SO-10270,2026-01-23,P-1007,Haven Desk Lamp,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,45.25
+SO-10247,2026-01-10,P-1009,Cove Acoustic Panel,Office Supplies,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,5,89.0
+SO-10235,2026-01-08,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,4,199.0
+SO-10220,2026-02-22,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,5,199.0
+SO-10058,2026-02-02,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,79.0
+SO-10210,2026-01-24,P-1003,"Flux 27"" Monitor",Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,9,289.99
+SO-10106,2026-02-15,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,11,329.0
+SO-10006,2026-01-02,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,3,24.99
+SO-10089,2026-02-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,329.0
+SO-10316,2026-01-20,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,10,129.5
+SO-10056,2026-03-29,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,11,199.0
+SO-10023,2026-01-29,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,11,24.99
+SO-10111,2026-03-20,P-1006,Summit Laptop Stand,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,9,79.0
+SO-10354,2026-01-20,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,12,45.25
+SO-10271,2026-03-22,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,11,329.0
+SO-10282,2026-03-15,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,11,59.99
+SO-10069,2026-02-11,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,1,89.0
+SO-10217,2026-01-11,P-1005,Drift Wireless Mouse,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,1,59.99
+SO-10195,2026-03-11,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,3,59.99
+SO-10336,2026-01-14,P-1007,Haven Desk Lamp,Accessories,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,45.25
+SO-10223,2026-01-05,P-1006,Summit Laptop Stand,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,79.0
+SO-10326,2026-03-25,P-1005,Drift Wireless Mouse,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,59.99
+SO-10132,2026-01-08,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,9,289.99
+SO-10182,2026-03-14,P-1007,Haven Desk Lamp,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,45.25
+SO-10305,2026-03-18,P-1009,Cove Acoustic Panel,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,12,89.0
+SO-10141,2026-03-31,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,129.5
+SO-10095,2026-02-17,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,1,549.0
+SO-10123,2026-03-08,P-1008,Pulse USB-C Dock,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,199.0
+SO-10331,2026-02-19,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,10,24.99
+SO-10013,2026-01-10,P-1006,Summit Laptop Stand,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,1,79.0
+SO-10064,2026-01-09,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,129.5
+SO-10035,2026-02-04,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,199.0
+SO-10154,2026-02-19,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,6,549.0
+SO-10205,2026-03-09,P-1010,Ridge Notebook Set,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,7,24.99
+SO-10264,2026-01-31,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,129.5
+SO-10307,2026-02-06,P-1008,Pulse USB-C Dock,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,199.0
+SO-10294,2026-01-13,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,45.25
+SO-10107,2026-03-29,P-1009,Cove Acoustic Panel,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,9,89.0
+SO-10135,2026-03-13,P-1009,Cove Acoustic Panel,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,89.0
+SO-10128,2026-03-01,P-1010,Ridge Notebook Set,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,7,24.99
+SO-10097,2026-03-14,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,329.0
+SO-10199,2026-02-27,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,6,199.0
+SO-10244,2026-02-24,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,8,59.99
+SO-10340,2026-02-18,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,45.25
+SO-10118,2026-01-26,P-1005,Drift Wireless Mouse,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,7,59.99
+SO-10253,2026-03-16,P-1004,Torrent Mechanical Keyboard,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,7,129.5
+SO-10347,2026-02-15,P-1004,Torrent Mechanical Keyboard,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,9,129.5
+SO-10249,2026-02-09,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,10,549.0
+SO-10094,2026-02-26,P-1009,Cove Acoustic Panel,Office Supplies,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,89.0
+SO-10049,2026-01-02,P-1004,Torrent Mechanical Keyboard,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,2,129.5
+SO-10213,2026-02-07,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,129.5
+SO-10351,2026-01-25,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,59.99
+SO-10179,2026-02-04,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,6,129.5
+SO-10241,2026-03-13,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,7,89.0
+SO-10207,2026-03-15,P-1007,Haven Desk Lamp,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,10,45.25
+SO-10343,2026-03-28,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,45.25
+SO-10061,2026-03-13,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,2,329.0
+SO-10136,2026-02-28,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,5,289.99
+SO-10059,2026-01-19,P-1004,Torrent Mechanical Keyboard,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,7,129.5
+SO-10114,2026-02-17,P-1009,Cove Acoustic Panel,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,7,89.0
+SO-10290,2026-03-12,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,6,129.5
+SO-10191,2026-01-26,P-1009,Cove Acoustic Panel,Office Supplies,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,4,89.0
+SO-10263,2026-03-22,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,199.0
+SO-10293,2026-01-20,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,199.0
+SO-10156,2026-02-24,P-1007,Haven Desk Lamp,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,5,45.25
+SO-10113,2026-02-26,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,1,59.99
+SO-10060,2026-03-02,P-1003,"Flux 27"" Monitor",Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,289.99
+SO-10254,2026-01-07,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,129.5
+SO-10306,2026-03-26,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,2,289.99
+SO-10093,2026-02-18,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,10,289.99
+SO-10105,2026-02-13,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,5,129.5
+SO-10011,2026-02-19,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,2,199.0
+SO-10112,2026-03-16,P-1002,Nimbus Ergonomic Chair,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,4,329.0
+SO-10184,2026-01-30,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,329.0
+SO-10084,2026-01-19,P-1005,Drift Wireless Mouse,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,5,59.99
+SO-10274,2026-03-28,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,1,199.0
+SO-10083,2026-03-28,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,59.99
+SO-10039,2026-01-16,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,6,199.0
+SO-10300,2026-02-09,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,11,329.0
+SO-10067,2026-01-21,P-1009,Cove Acoustic Panel,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,89.0
+SO-10172,2026-02-26,P-1008,Pulse USB-C Dock,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,199.0
+SO-10350,2026-03-20,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,11,24.99
+SO-10341,2026-03-18,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,89.0
+SO-10051,2026-03-08,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,79.0
+SO-10151,2026-02-21,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,10,24.99
+SO-10346,2026-03-27,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,8,129.5
+SO-10079,2026-01-11,P-1010,Ridge Notebook Set,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,9,24.99
+SO-10070,2026-03-07,P-1001,Aurora Standing Desk,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,9,549.0
+SO-10115,2026-03-22,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,6,329.0
+SO-10098,2026-02-01,P-1010,Ridge Notebook Set,Office Supplies,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,24.99
+SO-10248,2026-03-07,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,5,45.25
+SO-10174,2026-02-26,P-1008,Pulse USB-C Dock,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,12,199.0
+SO-10109,2026-01-06,P-1003,"Flux 27"" Monitor",Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,289.99
+SO-10092,2026-01-16,P-1007,Haven Desk Lamp,Accessories,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,45.25
+SO-10287,2026-02-27,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,1,549.0
+SO-10278,2026-02-09,P-1005,Drift Wireless Mouse,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,59.99
+SO-10009,2026-02-16,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,6,45.25
+SO-10185,2026-03-27,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,10,129.5
+SO-10260,2026-02-04,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,6,329.0
+SO-10216,2026-03-25,P-1009,Cove Acoustic Panel,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,3,89.0
+SO-10047,2026-01-30,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,2,329.0
+SO-10269,2026-02-02,P-1007,Haven Desk Lamp,Accessories,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,9,45.25
+SO-10065,2026-02-20,P-1007,Haven Desk Lamp,Accessories,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,45.25
+SO-10358,2026-01-08,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,79.0
+SO-10192,2026-03-18,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,9,199.0
+SO-10286,2026-03-23,P-1003,"Flux 27"" Monitor",Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,11,289.99
+SO-10291,2026-01-23,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,5,89.0
+SO-10322,2026-01-10,P-1007,Haven Desk Lamp,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,8,45.25
+SO-10066,2026-02-25,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,199.0
+SO-10200,2026-02-03,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,8,289.99
+SO-10353,2026-03-15,P-1003,"Flux 27"" Monitor",Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,11,289.99
+SO-10179,2026-02-04,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,6,129.5
+SO-10072,2026-03-19,P-1003,"Flux 27"" Monitor",Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,2,289.99
+SO-10041,2026-01-12,P-1010,Ridge Notebook Set,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,12,24.99
+SO-10170,2026-01-03,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,7,329.0
+SO-10076,2026-02-04,P-1006,Summit Laptop Stand,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,7,79.0
+SO-10129,2026-02-20,P-1010,Ridge Notebook Set,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,24.99
+SO-10145,2026-03-04,P-1001,Aurora Standing Desk,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,549.0
+SO-10197,2026-03-24,P-1005,Drift Wireless Mouse,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,8,59.99
+SO-10285,2026-03-29,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,129.5
+SO-10048,2026-03-18,P-1006,Summit Laptop Stand,Accessories,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,79.0
+SO-10168,2026-03-15,P-1005,Drift Wireless Mouse,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,1,59.99
+SO-10033,2026-03-25,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,6,329.0
+SO-10171,2026-02-26,P-1008,Pulse USB-C Dock,Electronics,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,6,199.0
+SO-10026,2026-03-17,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,89.0
+SO-10173,2026-03-21,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,9,89.0
+SO-10209,2026-03-27,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,129.5
+SO-10198,2026-03-16,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,329.0
+SO-10144,2026-02-20,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,10,129.5
+SO-10190,2026-01-17,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,12,129.5
+SO-10186,2026-03-13,P-1006,Summit Laptop Stand,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,9,79.0
+SO-10081,2026-02-18,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,5,329.0
+SO-10312,2026-03-25,P-1002,Nimbus Ergonomic Chair,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,11,329.0
+SO-10267,2026-01-07,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,6,59.99
+SO-10268,2026-02-16,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,6,549.0
+SO-10317,2026-01-20,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,3,549.0
+SO-10224,2026-03-29,P-1004,Torrent Mechanical Keyboard,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,129.5
+SO-10126,2026-01-27,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,3,59.99
+SO-10020,2026-03-30,P-1005,Drift Wireless Mouse,Electronics,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,6,59.99
+SO-10324,2026-03-07,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,329.0
+SO-10258,2026-01-03,P-1002,Nimbus Ergonomic Chair,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,12,329.0
+SO-10043,2026-03-13,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,3,289.99
+SO-10175,2026-02-12,P-1010,Ridge Notebook Set,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,24.99
+SO-10178,2026-01-25,P-1008,Pulse USB-C Dock,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,8,199.0
+SO-10086,2026-03-20,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,4,59.99
+SO-10031,2026-03-10,P-1010,Ridge Notebook Set,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,5,24.99
+SO-10366,2026-01-02,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,24.99
+SO-10256,2026-01-06,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,3,289.99
+SO-10243,2026-03-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,12,329.0
+SO-10309,2026-01-14,P-1004,Torrent Mechanical Keyboard,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,11,129.5
+SO-10164,2026-01-22,P-1010,Ridge Notebook Set,Office Supplies,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,5,24.99
+SO-10096,2026-03-30,P-1006,Summit Laptop Stand,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,4,79.0
+SO-10333,2026-01-14,P-1010,Ridge Notebook Set,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,12,24.99
+SO-10292,2026-02-14,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,199.0
+SO-10230,2026-02-23,P-1003,"Flux 27"" Monitor",Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,12,289.99
+SO-10021,2026-01-06,P-1001,Aurora Standing Desk,Furniture,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,6,549.0
+SO-10283,2026-02-07,P-1001,Aurora Standing Desk,Furniture,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,4,549.0
+SO-10297,2026-03-24,P-1005,Drift Wireless Mouse,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,59.99
+SO-10352,2026-02-15,P-1005,Drift Wireless Mouse,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,1,59.99
+SO-10196,2026-01-08,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,59.99
+SO-10355,2026-03-10,P-1001,Aurora Standing Desk,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,549.0
+SO-10304,2026-02-18,P-1007,Haven Desk Lamp,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,11,45.25
+SO-10314,2026-03-15,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,4,129.5
+SO-10046,2026-03-09,P-1006,Summit Laptop Stand,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,8,79.0
+SO-19999,2026-02-11,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,-3,129.5
+SO-10039,2026-01-16,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,6,199.0
+SO-10146,2026-02-20,P-1006,Summit Laptop Stand,Accessories,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,79.0
+SO-10188,2026-02-05,P-1006,Summit Laptop Stand,Accessories,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,5,79.0
+SO-10029,2026-03-23,P-1002,Nimbus Ergonomic Chair,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,3,329.0
+SO-10019,2026-03-02,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,7,129.5
+SO-10231,2026-03-27,P-1008,Pulse USB-C Dock,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,7,199.0
+SO-10236,2026-03-22,P-1009,Cove Acoustic Panel,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,8,89.0
+SO-10158,2026-02-15,P-1009,Cove Acoustic Panel,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,4,89.0
+SO-10037,2026-01-21,P-1009,Cove Acoustic Panel,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,6,89.0
+SO-10259,2026-03-26,P-1003,"Flux 27"" Monitor",Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,3,289.99
+SO-10180,2026-03-14,P-1005,Drift Wireless Mouse,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,1,59.99
+SO-10028,2026-01-13,P-1003,"Flux 27"" Monitor",Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,289.99
+SO-10302,2026-03-06,P-1001,Aurora Standing Desk,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,2,549.0
+SO-10140,2026-01-19,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,3,79.0
+SO-10155,2026-02-12,P-1004,Torrent Mechanical Keyboard,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,6,129.5
+SO-10323,2026-03-08,P-1008,Pulse USB-C Dock,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,10,199.0
+SO-10226,2026-02-06,P-1009,Cove Acoustic Panel,Office Supplies,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,3,89.0
+SO-10240,2026-01-22,P-1010,Ridge Notebook Set,Office Supplies,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,5,24.99
+SO-10034,2026-02-26,P-1002,Nimbus Ergonomic Chair,Furniture,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,3,329.0
+SO-10225,2026-01-24,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,8,24.99
+SO-10077,2026-03-01,P-1003,"Flux 27"" Monitor",Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,6,289.99
+SO-10161,2026-03-03,P-1004,Torrent Mechanical Keyboard,Electronics,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,11,129.5
+SO-10173,2026-03-21,P-1009,Cove Acoustic Panel,Office Supplies,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,9,89.0
+SO-10165,2026-02-10,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,10,329.0
+SO-10319,2026-01-03,P-1001,Aurora Standing Desk,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,6,549.0
+SO-10325,2026-03-27,P-1010,Ridge Notebook Set,Office Supplies,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,9,24.99
+SO-10329,2026-03-20,P-1002,Nimbus Ergonomic Chair,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,3,329.0
+SO-10289,2026-02-24,P-1005,Drift Wireless Mouse,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,3,59.99
+SO-10348,2026-02-06,P-1006,Summit Laptop Stand,Accessories,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,10,79.0
+SO-10229,2026-03-28,P-1006,Summit Laptop Stand,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,2,79.0
+SO-10296,2026-03-29,P-1008,Pulse USB-C Dock,Electronics,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,12,199.0
+SO-10288,2026-01-18,P-1010,Ridge Notebook Set,Office Supplies,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,2,24.99
+SO-10237,2026-01-28,P-1008,Pulse USB-C Dock,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,5,199.0
+SO-10252,2026-03-01,P-1009,Cove Acoustic Panel,Office Supplies,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,6,89.0
+SO-10321,2026-01-18,P-1005,Drift Wireless Mouse,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,12,59.99
+SO-10090,2026-01-18,P-1001,Aurora Standing Desk,Furniture,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,11,549.0
+SO-10038,2026-03-19,P-1003,"Flux 27"" Monitor",Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,6,289.99
+SO-10335,2026-02-14,P-1004,Torrent Mechanical Keyboard,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,129.5
+SO-10078,2026-03-01,P-1002,Nimbus Ergonomic Chair,Furniture,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,10,329.0
+SO-10308,2026-02-27,P-1006,Summit Laptop Stand,Accessories,C-2004,Deltawave GmbH,einkauf@deltawave.de,Germany,Enterprise,8,79.0
+SO-10088,2026-02-03,P-1005,Drift Wireless Mouse,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,1,59.99
+SO-10101,2026-01-22,P-1004,Torrent Mechanical Keyboard,Electronics,C-2005,Ember Studio,hello@emberstudio.co,Australia,Startup,12,129.5
+SO-10131,2026-02-25,P-1001,Aurora Standing Desk,Furniture,C-2002,Borealis Labs,purchasing@borealislabs.io,Canada,Startup,4,549.0
+SO-10074,2026-03-22,P-1004,Torrent Mechanical Keyboard,Electronics,C-2001,Acme Robotics,ops@acmerobotics.com,United States,Enterprise,2,129.5
+SO-10052,2026-01-29,P-1005,Drift Wireless Mouse,Electronics,C-2008,Harbor Fintech,admin@harborfin.tech,Singapore,Startup,9,59.99
+SO-10120,2026-03-13,P-1005,Drift Wireless Mouse,Electronics,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,1,59.99
+SO-10075,2026-02-04,P-1007,Haven Desk Lamp,Accessories,C-2006,Fjord Systems,it@fjordsystems.no,Norway,SMB,4,45.25
+SO-10330,2026-02-06,P-1002,Nimbus Ergonomic Chair,Furniture,C-2003,Cinder Analytics,finance@cinder.ai,United Kingdom,SMB,10,329.0
+SO-10372,2026-01-04,P-1001,Aurora Standing Desk,Furniture,C-2007,Glacier Health,procurement@glacierhealth.com,United States,Enterprise,8,549.0

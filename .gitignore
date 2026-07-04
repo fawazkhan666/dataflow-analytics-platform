@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Environment
+.env
+!.env.example
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+
+# Data / artifacts
+*.parquet
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
